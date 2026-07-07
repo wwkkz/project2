@@ -1,0 +1,22 @@
+# ESP-IDF build outputs
+build/
+build_*/
+build-stale*/
+build_stale*/
+
+# Generated dependency cache
+managed_components/
+
+# Local editor and system files
+.vscode/
+.idea/
+main/private_config.h
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Python/cache artifacts
+__pycache__/
+*.pyc
